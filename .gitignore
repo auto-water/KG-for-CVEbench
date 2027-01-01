@@ -1,0 +1,31 @@
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local environment overrides
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Raw scraped caches, runtime logs, SQLite journal/temp files
+data/raw/
+data/*.log
+data/*.tmp
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/smoke_*.sqlite*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

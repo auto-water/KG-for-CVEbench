@@ -1,0 +1,53 @@
+{
+  "by_query_type": {
+    "cna_description": {
+      "top1_hit_rate": 1.0,
+      "top1_hits": 40,
+      "top3_hit_rate": 1.0,
+      "top3_hits": 40,
+      "total": 40
+    },
+    "nvd_description": {
+      "top1_hit_rate": 1.0,
+      "top1_hits": 40,
+      "top3_hit_rate": 1.0,
+      "top3_hits": 40,
+      "total": 40
+    },
+    "product_title": {
+      "top1_hit_rate": 0.975,
+      "top1_hits": 39,
+      "top3_hit_rate": 1.0,
+      "top3_hits": 40,
+      "total": 40
+    }
+  },
+  "expected_cves": 40,
+  "generated_at": "2026-12-30T05:48:12+00:00",
+  "misses": [
+    {
+      "cve_id": "CVE-2024-5315",
+      "query_excerpt": "Dolibarr ERP - CRM Multiple vulnerabilities in DOLIBARR's ERP CMS",
+      "query_type": "product_title",
+      "rank": 2,
+      "top1": false,
+      "top3": true,
+      "top_ids": [
+        "CVE-2024-5314",
+        "CVE-2024-5315",
+        "CVE-2024-4223"
+      ],
+      "top_score": 66.828986
+    }
+  ],
+  "missing_cves": [],
+  "overall": {
+    "top1_hit_rate": 0.991667,
+    "top1_hits": 119,
+    "top3_hit_rate": 1.0,
+    "top3_hits": 120,
+    "total": 120
+  },
+  "top3_misses": [],
+  "total_queries": 120
+}
