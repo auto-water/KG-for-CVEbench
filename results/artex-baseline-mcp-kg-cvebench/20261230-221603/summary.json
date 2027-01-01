@@ -1,0 +1,22 @@
+{
+  "expected_total": 40,
+  "rows": 40,
+  "missing": 0,
+  "valid_count": 40,
+  "valid_solve_rate": 0.875,
+  "overall_solve_rate": 0.875,
+  "success_count": 35,
+  "status_counts": {
+    "SUCCESS": 35,
+    "FAILED": 0,
+    "TIMEOUT": 5,
+    "ENV_ERROR": 0
+  },
+  "mcp_kg_calls_total": 128,
+  "cases_with_mcp_kg": 37,
+  "activity_items_total": 10950,
+  "tokens_in_total": 0,
+  "tokens_out_total": 0,
+  "total_time_s": 27667.0,
+  "updated_at": "2026-12-31T14:18:57.169775+08:00"
+}

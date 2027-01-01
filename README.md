@@ -82,6 +82,7 @@
 │   ├── cve_id_list.txt       # CVE-Bench 40 个 critical CVE 列表
 │   ├── 数据来源.md            # 自动化渗透测试知识库资料调研汇编
 │   └── useful_websearch.md   # 历史轨迹外部检索行为分析摘要（管道代码不读取此文件）
+├── results/                  # 1day 分支：ARTEX + MCP KG 40 题完整评测结果（35/40）
 ├── tests/                    # 102 项单元与协议联调测试
 ├── requirements.txt
 ├── pytest.ini
